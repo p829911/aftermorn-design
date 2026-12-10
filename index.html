@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그날아침 리디자인 시안 비교</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#17181F;--surface:#20222B;--text:#ECEDF2;--sub:#A7AABA;--accent:#B7C0FF;--line:#3A3D4C}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--text);
+ line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+header,section,footer{max-width:1280px;margin:0 auto;padding:0 32px}
+header{padding-top:64px;padding-bottom:40px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.25;letter-spacing:-0.03em;font-weight:700}
+.lede{max-width:40rem;color:var(--sub);margin-top:14px;font-size:17px}
+.pick{margin-top:22px;max-width:44rem;padding:18px 22px;border-radius:18px;background:var(--surface);font-size:16px}
+.pick strong{color:var(--accent)}
+section{padding-top:56px;padding-bottom:24px;border-top:1px solid var(--line)}
+section + section{margin-top:24px}
+h2{font-size:26px;letter-spacing:-0.02em}
+h2 span{color:var(--sub);font-weight:500;font-size:18px;margin-left:8px}
+.desc{max-width:44rem;color:var(--sub);margin-top:8px;font-size:16px}
+.row{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:20px;margin-top:28px;align-items:start}
+figure img{width:100%;height:auto;display:block;border-radius:22px;background:var(--surface)}
+figcaption{font-size:14px;color:var(--sub);margin-top:10px}
+.more{margin-top:16px;font-size:15px;color:var(--sub)}
+.more a{margin-right:16px}
+footer{padding-top:40px;padding-bottom:64px;color:var(--sub);font-size:14px;border-top:1px solid var(--line);margin-top:48px}
+@media (max-width:900px){
+ .row{grid-template-columns:repeat(4,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .row figure{scroll-snap-align:start}
+ header,section,footer{padding-left:20px;padding-right:20px}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>그날아침 리디자인 시안 비교</h1>
+<p class="lede">마신 다음 날 아침을 차분하게 돌아보는 앱으로 다시 그렸다. 명상·심리·저널 앱 14개를 참고해 방향 세 개를 만들었고, 캐릭터와 화면은 모두 직접 그린 벡터다. 문구는 지금 앱에 들어 있는 그대로다.</p>
+<p class="pick">추천은 <strong>① 새벽빛과 몽글</strong>이다. 새벽 하늘 다크 바탕이 숙취 아침 눈부심을 줄이고, 면으로만 그린 캐릭터라 꾸미기 색·소품을 옮기기 쉽다. ②의 이불은 몽글의 숙취 아침 포즈와 소품으로 가져온다.</p>
+</header>
+
+<section id="dawn" aria-labelledby="h-dawn">
+<h2 id="h-dawn">① 새벽빛<span>몽글 Mongle</span></h2>
+<p class="desc">동트기 직전 남보라 하늘에 라벤더 빛이 아래에서 번진다. 몽글은 새벽 하늘에서 내려온 작은 구름이고, 먼저 캐묻지 않고 옆에 있어 준다. 글꼴은 Pretendard다.</p>
+<div class="row">
+<figure><img src="mockups/dawn/sheet.png" alt="몽글 캐릭터 시트: 보통, 안심, 걱정, 졸림, 기쁨 표정과 라이트 모드 모습" width="1080" height="1440"><figcaption>캐릭터 시트</figcaption></figure>
+<figure><img src="mockups/dawn/home-morning-dark.png" alt="마신 다음 날 홈 다크: 졸린 몽글과 '어젯밤, 같이 맞춰 봐요.' 문장, 아침 기록 시작 버튼" width="1080" height="2400"><figcaption>마신 다음 날 홈, 다크</figcaption></figure>
+<figure><img src="mockups/dawn/morning1-dark.png" alt="아침 기록 1단계: 몸과 마음 상태를 표정 카드로 고르는 화면" width="1080" height="2400"><figcaption>아침 기록 1단계</figcaption></figure>
+<figure><img src="mockups/dawn/home-normal-light.png" alt="평소 홈 라이트: 13일째 카운터와 술 생각날 때 버튼" width="1080" height="2400"><figcaption>평소 홈, 라이트</figcaption></figure>
+</div>
+<p class="more">더 보기: <a href="mockups/dawn/home-morning-light.png">아침 홈 라이트</a><a href="mockups/dawn/en-home-morning-dark.png">영어 화면</a></p>
+</section>
+
+<section id="journal" aria-labelledby="h-journal">
+<h2 id="h-journal">② 아침 노트<span>이불이 Duvi</span></h2>
+<p class="desc">침대 옆 저널처럼 점 격자 종이 위에 잉크 남색을 쓴다. 이불이는 이불 밖으로 얼굴만 내민 친구이고, 기록 단계를 지날수록 이불을 걷어 낸다. 제목은 고운바탕, 본문은 Pretendard다.</p>
+<div class="row">
+<figure><img src="mockups/journal/sheet.png" alt="이불이 캐릭터 시트: 다섯 표정과 라이트 모드 모습" width="1080" height="1440"><figcaption>캐릭터 시트</figcaption></figure>
+<figure><img src="mockups/journal/home-morning-dark.png" alt="마신 다음 날 홈 다크: 줄 노트 카드 안의 문장과 이불 속 캐릭터" width="1080" height="2400"><figcaption>마신 다음 날 홈, 다크</figcaption></figure>
+<figure><img src="mockups/journal/morning1-dark.png" alt="아침 기록 1단계: 표정 카드 선택 화면" width="1080" height="2400"><figcaption>아침 기록 1단계</figcaption></figure>
+<figure><img src="mockups/journal/home-normal-light.png" alt="평소 홈 라이트: 세리프 숫자 13일째와 그날 아침의 나 인용" width="1080" height="2400"><figcaption>평소 홈, 라이트</figcaption></figure>
+</div>
+<p class="more">더 보기: <a href="mockups/journal/home-morning-light.png">아침 홈 라이트</a><a href="mockups/journal/en-home-morning-dark.png">영어 화면</a></p>
+</section>
+
+<section id="still" aria-labelledby="h-still">
+<h2 id="h-still">③ 고요<span>해싹 Sprig</span></h2>
+<p class="desc">세이지 초록과 안개색만 쓰고, 화면을 가로지르는 지평선 한 줄을 둔다. 해싹은 지평선 위로 반쯤 뜬 해에 새싹이 돋은 모양이고, 오늘 기분만큼만 떠오른다. 글꼴은 SUIT다.</p>
+<div class="row">
+<figure><img src="mockups/still/sheet.png" alt="해싹 캐릭터 시트: 다섯 표정과 라이트 모드 모습" width="1080" height="1440"><figcaption>캐릭터 시트</figcaption></figure>
+<figure><img src="mockups/still/home-morning-dark.png" alt="마신 다음 날 홈 다크: 지평선에 반쯤 걸친 졸린 해싹과 큰 문장" width="1080" height="2400"><figcaption>마신 다음 날 홈, 다크</figcaption></figure>
+<figure><img src="mockups/still/morning1-dark.png" alt="아침 기록 1단계: 표정 카드 선택 화면" width="1080" height="2400"><figcaption>아침 기록 1단계</figcaption></figure>
+<figure><img src="mockups/still/home-normal-light.png" alt="평소 홈 라이트: 가는 숫자 13일째와 세이지 버튼" width="1080" height="2400"><figcaption>평소 홈, 라이트</figcaption></figure>
+</div>
+<p class="more">더 보기: <a href="mockups/still/home-morning-light.png">아침 홈 라이트</a><a href="mockups/still/en-home-morning-dark.png">영어 화면</a></p>
+</section>
+
+<footer>
+<p>그날아침(Aftermorn) 디자인 시안이다. 앱은 아직 바뀌지 않았다. 레퍼런스 메모와 팔레트, 대비, 작업량은 저장소의 docs/design 문서에 있다. 글꼴은 Pretendard, 고운바탕, SUIT이고 모두 SIL OFL 1.1이다.</p>
+</footer>
+</body>
+</html>
